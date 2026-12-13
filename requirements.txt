@@ -1,0 +1,5 @@
+numpy
+Pillow>=9.1
+PyYAML
+ultralytics==8.4.235
+imageio-ffmpeg

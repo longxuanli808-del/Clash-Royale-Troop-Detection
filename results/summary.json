@@ -1,0 +1,39 @@
+{
+  "seed": 543,
+  "scene_pairs": 3000,
+  "pairs_with_removals": 1470,
+  "scene_modes": {
+    "manual": 1,
+    "crowded": 1500,
+    "spread": 1499
+  },
+  "foreground_alpha_min": 128,
+  "remove_if_occlusion_above": 0.5,
+  "occlusion_layers": "original_layout",
+  "class_counts": {
+    "ice-golem": {
+      "baseline": 3433,
+      "filtered": 2418,
+      "removed": 1015,
+      "removal_rate": 0.2956597727934751
+    },
+    "musketeer": {
+      "baseline": 3366,
+      "filtered": 2149,
+      "removed": 1217,
+      "removal_rate": 0.36155674390968506
+    },
+    "skeleton": {
+      "baseline": 3342,
+      "filtered": 1980,
+      "removed": 1362,
+      "removal_rate": 0.40754039497307004
+    },
+    "hog-rider": {
+      "baseline": 3328,
+      "filtered": 2451,
+      "removed": 877,
+      "removal_rate": 0.26352163461538464
+    }
+  }
+}

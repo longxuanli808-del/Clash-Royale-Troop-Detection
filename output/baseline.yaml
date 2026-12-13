@@ -1,0 +1,10 @@
+# Keep this file next to synthetic_train/ and real_yolo/ and pass its absolute path to YOLO.
+train: synthetic_train/baseline/images
+val: real_yolo/real_val.txt
+test: real_yolo/real_test.txt
+
+names:
+  0: ice-golem
+  1: musketeer
+  2: skeleton
+  3: hog-rider
